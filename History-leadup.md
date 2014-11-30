@@ -15,3 +15,9 @@ Subscribed to Mixamo, downloaded Fuse. https://www.mixamo.com/hello
 Downloaded Makehuman open source toolkit. http://bugtracker.makehuman.org/
 
 Going to read this later: http://blogs.unity3d.com/2014/11/19/porting-to-unity-5-the-untold-rust-journey/
+
+Some stuff from June:
+
+https://extensions.sketchup.com/en/content/3d-tree-maker
+
+I also ran across MacroGL for the first time around then, but did not do more with it at that point.
