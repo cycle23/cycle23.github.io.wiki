@@ -4,3 +4,4 @@
     * [[Javascript Compiling ECMAScript 6 to 5|3.-Closure-transpilation,-ES6-=--ES5]]
     * [[RxJS TouchStart|4.-RxJS-TouchStart]]
     * [[Simple Intersect|5.-Simple-Intersect]]
+    * [[Simple Score|6.-Simple-Score]]
