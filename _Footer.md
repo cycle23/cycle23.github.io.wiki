@@ -7,4 +7,4 @@
     * [[Simple Score|6.-Simple-Score]]
     * [[Faster Score, Subscription loops and side effects|7.-Faster-Score,-Subscription-Loops,-Side-Effects]]
     * [[Cyclical Observer|8.-Cyclical-Observer]]
-
+    * [[Data Binding|9.-Data-Binding-to-Observables]]
