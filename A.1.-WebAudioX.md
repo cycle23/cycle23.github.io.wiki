@@ -9,3 +9,5 @@ The two together seem to almost get there, so combining them or learning more ab
 It'd be nice to have this unified. The bit says it should work fine for iOS. Maybe I'm missing something for that.
 
 Turns out I'm having trouble with Chrome and Safari on iOS. 
+
+At this stage, I may first spend some time just playing around with audio options and maybe building my own idea of a reactive sound effects toolkit. 
