@@ -15,3 +15,5 @@ At this stage, I may first spend some time just playing around with audio option
 And I've discovered as well that the reactive streams are tripled up in a bad way in regard to the pinkie stream.. so jump was being called 3 times with same event values, etc.
 
 Simplifying does not improve the situation on iOS or Android. Still need wifi for Android unless using WebAudio and still have issues with iOS (need to validate again later with WebAudio).
+
+Did validate things work fine on Mac as well, so now I really only have an issue with iOS and sound playing more or less randomly. This could be audio formatting issues with ogg. or mp3.. need to test that specifically.
