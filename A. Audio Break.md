@@ -48,8 +48,13 @@ It turns out that this is NOT the thing that fixed Chrome on Android. In fact, i
 ## WebAudio API
 Last note is that this may be the next thing to look at, WebAudio API. 
 
-http://airtightinteractive.com/demos/js/reactive/
-https://chromium.googlecode.com/svn/trunk/samples/audio/samples.html
-http://jeromeetienne.github.io
-http://jeromeetienne.github.io/slides/webaudioapi/#1
-http://webaudio.github.io/web-audio-api/
+
+* https://github.com/jeromeetienne/webaudiox
+
+Related:
+* http://airtightinteractive.com/demos/js/reactive/
+* https://chromium.googlecode.com/svn/trunk/samples/audio/samples.html
+* http://jeromeetienne.github.io
+* http://jeromeetienne.github.io/slides/webaudioapi/#1
+* http://webaudio.github.io/web-audio-api/
+* http://www.html5rocks.com/en/tutorials/audio/scheduling/
