@@ -11,3 +11,5 @@ It'd be nice to have this unified. The bit says it should work fine for iOS. May
 Turns out I'm having trouble with Chrome and Safari on iOS. 
 
 At this stage, I may first spend some time just playing around with audio options and maybe building my own idea of a reactive sound effects toolkit. 
+
+And I've discovered as well that the reactive streams are tripled up in a bad way in regard to the pinkie stream.. so jump was being called 3 times with same event values, etc.
