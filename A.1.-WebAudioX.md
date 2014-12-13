@@ -1,3 +1,8 @@
 https://github.com/jeromeetienne/webaudiox
 
-Using this library works well on Chrome on Android as well as other platforms and Firefox on both as well. It did not work on IE11 on Windows 8.1.
+Using this library works well on Chrome on Android as well as other platforms and Firefox on both as well. It did not work on IE11 on Windows 8.1 or Safari on iOS.
+
+I still have issues as well on iOS with timing of audio, but maybe due to use of 0 index.
+
+The two together seem to almost get there, so combining them or learning more about webaudiox efforts/shim for these platforms may help.
+
