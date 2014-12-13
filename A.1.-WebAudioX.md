@@ -7,3 +7,5 @@ I still have issues as well on iOS with timing of audio with the other lib.
 The two together seem to almost get there, so combining them or learning more about webaudiox efforts/shim for these platforms may help.
 
 It'd be nice to have this unified. The bit says it should work fine for iOS. Maybe I'm missing something for that.
+
+Turns out I'm having trouble with Chrome and Safari on iOS. 
