@@ -10,4 +10,5 @@
     * [[Data Binding|9.-Data-Binding-to-Observables]]
 * [[Audio Break|A.-Audio-Break]]
     * [[WebAudioX|A.1.-WebAudioX]]
+    * [[iOS Issues|A.2.-iOS-Audio-Combined-with-RXJs-Issues]]
 
