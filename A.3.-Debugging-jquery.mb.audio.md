@@ -23,3 +23,11 @@ Biggest clue seems to be that you need synchronous event management to trigger a
 Looks like it will be useful to use something like: http://www.sitepoint.com/debugging-mobile-with-jsconsole/
 
 Using this shows the same results.. no play or error events, only registering the canplay event when running on iOS.
+
+And found another site for more info:
+
+https://remysharp.com/2010/12/23/audio-sprites
+
+And:
+
+http://stackoverflow.com/questions/25509632/audio-element-refuses-to-fire-play-event-on-android for more events
