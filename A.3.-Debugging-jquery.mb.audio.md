@@ -20,3 +20,6 @@ Using this I see "canplay" event only but no play event in iOS.
 
 Biggest clue seems to be that you need synchronous event management to trigger audio in iOS, and with RxJS, I am definitely not synchronous.
 
+Looks like it will be useful to use something like: http://www.sitepoint.com/debugging-mobile-with-jsconsole/
+
+
