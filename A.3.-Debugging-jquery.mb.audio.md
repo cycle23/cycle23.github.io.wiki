@@ -22,4 +22,4 @@ Biggest clue seems to be that you need synchronous event management to trigger a
 
 Looks like it will be useful to use something like: http://www.sitepoint.com/debugging-mobile-with-jsconsole/
 
-
+Using this shows the same results.. no play or error events, only registering the canplay event when running on iOS.
