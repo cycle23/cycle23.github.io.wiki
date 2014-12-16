@@ -31,3 +31,8 @@ https://remysharp.com/2010/12/23/audio-sprites
 And:
 
 http://stackoverflow.com/questions/25509632/audio-element-refuses-to-fire-play-event-on-android for more events
+
+This URL is the one I've got for debug:
+http://jsconsole.com/?%3Alisten%20F669B7E1-7ED2-4983-8E15-51D1C7A563C0
+
+I'm seeing more events from the recent add, but no pause or play. Can now start to narrow down on the issue, but the most reasonable assumption is that somewhere the system now thinks I am violating the "synchronous" issue due to the callback soup here.
