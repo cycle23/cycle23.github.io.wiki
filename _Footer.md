@@ -11,4 +11,5 @@
 * [[Audio Break|A.-Audio-Break]]
     * [[WebAudioX|A.1.-WebAudioX]]
     * [[iOS Issues|A.2.-iOS-Audio-Combined-with-RXJs-Issues]]
+    * [[Debugging jquery.mb.audio|A.3.-Debuggin-jquery.mb.audio]]
 
