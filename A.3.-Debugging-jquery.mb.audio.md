@@ -5,3 +5,5 @@ Turns out mostly it swings on seekable, currentTime and timeout features of the 
 I've also found a blur muteAll event but no returning focus when testing in Chrome.
 
 This does not seem to be related so far to this issue. Everything seems to line up from perspective of alerts and such, but no sound.
+
+Keep in mind this is also true for just trying to play direct audio. 
