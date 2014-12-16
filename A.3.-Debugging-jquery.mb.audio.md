@@ -12,3 +12,8 @@ May try: http://jplayer.org/latest/developer-guide/
 
 But assume same issues may crop up.
 
+Useful info here for debugging:
+
+http://stackoverflow.com/questions/25023211/html5-audio-why-not-working-on-ios-no-autoplay-involved
+
+Using this I see "canplay" event only but no play event in iOS.
