@@ -1,4 +1,4 @@
-Completed the 40 exercises on [Learn RX|https://github.com/jhusain/learnrx].
+Completed the 40 exercises on [[Learn RX|https://github.com/jhusain/learnrx]].
 
 This took probably 5-10 hours or so of time over the past week. Main idea was the basic functions:
 
@@ -14,5 +14,5 @@ Throttle and distinct options were also demonstrated.
 
 Error retry and exception was just breezed over at the end.
 
-From here I'll be reviewing the [Getting Started|https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs] section of the main RxJS documentation.
+From here I'll be reviewing the [[Getting Started|https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs]] section of the main RxJS documentation.
 
