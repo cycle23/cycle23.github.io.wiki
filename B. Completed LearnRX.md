@@ -14,3 +14,5 @@ Throttle and distinct options were also demonstrated.
 
 Error retry and exception was just breezed over at the end.
 
+From here I'll be reviewing the [Getting Started|https://github.com/Reactive-Extensions/RxJS/tree/master/doc#getting-started-with-rxjs] section of the main RxJS documentation.
+
