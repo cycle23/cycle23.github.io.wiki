@@ -13,5 +13,5 @@
     * [[iOS Issues|A.2.-iOS-Audio-Combined-with-RXJs-Issues]]
     * [[Debugging jquery.mb.audio|A.3.-Debugging-jquery.mb.audio]]
 * [[Learn RX|B.-Completed-LearnRX]]
-    * [[Node JS and RX|B.1.-Using-NodeJS]]
+    * [[Node JS and RX|B.1.-Using-Node.js]]
 
