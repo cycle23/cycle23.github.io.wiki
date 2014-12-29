@@ -14,3 +14,6 @@ ie:
 
 However, that also does not work right, as Set there is not defining proper Array items such as .prototype.size.
 
+Same with Map.
+
+And probably no Generator, so not even trying.
