@@ -13,3 +13,7 @@ Could not get the first querySelectorAll example to work under Chrome or Firefox
 Then I get "no listener found" exceptions when trying to proceed to the jQuery example. Not looking great.
 
 In general, wasn't able to run or get too much from this sample. Need more background in jQuery and others themselves, perhaps, before going down this road.
+
+Got a bit further to:
+
+[[Promises|https://github.com/Reactive-Extensions/RxJS/blob/master/doc/gettingstarted/promises.md]]
