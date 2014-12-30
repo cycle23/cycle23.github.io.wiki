@@ -9,3 +9,5 @@ I believe the second codec package made it possible to import the files natively
 
 Saving the videos Uncompressed seems to fail badly at high quality. The next level down is a good 30fps and 1024x576. However, trying to import that seems to fail during export to H.264 and also has artifacts seen during preview. The medium level outputs at 15fps. Doesn't help to change resolution.
 
+What did help was using VLC to re-encode as [[VP8|http://en.wikipedia.org/wiki/VP8]]
+
