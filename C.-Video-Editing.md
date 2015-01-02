@@ -13,7 +13,7 @@ What did help was using VLC to re-encode as [[VP8|http://en.wikipedia.org/wiki/V
 
 From bat file:
 
-    for %%a in (*.avi) do "C:\Program Files\VideoLAN\VLC\vlc" --encoder=VP80 --extraintf=http:logger \
-       --verbose=2 --file-logging --logfile=convert.txt -I dummy "%%a" \
+    for %%a in (*.avi) do "C:\Program Files\VideoLAN\VLC\vlc" --encoder=VP80 \
+        --extraintf=http:logger --verbose=2 --file-logging --logfile=convert.txt -I dummy "%%a" \
        --sout=#transcode{vcodec=VP80,acodec=mp3}:standard{access=file,mux=avi,dst="%%~na"_vp8.avi} \
        vlc://quit
