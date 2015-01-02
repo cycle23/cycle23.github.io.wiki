@@ -20,4 +20,8 @@ From bat file:
 
 Important to note you must specify the codec in uppercase, at least on Windows. I chased that one for a while before it finally clicked.
 
+After a bit of editing I am trying to do further conversions with 4096 video bitrate and audio-sync options in transcode:
+
+    #transcode{vcodec=VP80,acodec=mp3,vb=4096,ab=192,channels=2,audio-sync}
+
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
