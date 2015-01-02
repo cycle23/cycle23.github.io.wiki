@@ -18,4 +18,6 @@ From bat file:
        --sout=#transcode{vcodec=VP80,acodec=mp3}:standard{access=file,mux=avi,dst="%%~na"_vp8.avi} \
        vlc://quit
 
+Important to note you must specify the codec in uppercase, at least on Windows. I chased that one for a while before it finally clicked.
+
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
