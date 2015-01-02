@@ -24,6 +24,10 @@ After a bit of editing I am trying to do further conversions with 4096 video bit
 
     #transcode{vcodec=VP80,acodec=mp3,vb=4096,ab=192,channels=2,audio-sync}
 
-May even try video at 10Mbps and 350kbps for audio.
+Tried 10Mbps and 350kbps for audio/video and had similar results.
+
+The glitches in video seem to come from the original source in some instances. The audio sync issue is introduced during transcoding. Looking into constant bit rate vs. variable. May need to extract the audio separately and patch the wav back in after the fact.
+
+Tried the vlc "threads=" option but I think that is probably requiring a special build. It seemed to divide the job, but only run one thread.
 
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
