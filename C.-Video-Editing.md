@@ -5,9 +5,11 @@ I installed the [[VLC codec extension package|http://www.vlccodec.com/]] as well
 More info here if I want to then inject videos back into the game:
 [[Replace TV Programs in Sims4|http://www.modthesims.info/showthread.php?t=533897]]
 
-I believe the second codec package made it possible to import the files natively to Adobe Premiere.
+More [[info here for Sims 4 cheats|http://www.reddit.com/r/sims4Cheats/wiki/index]] that also help get desired effects.
 
 Saving the videos Uncompressed seems to fail badly at high quality. The next level down is a good 30fps and 1024x576. However, trying to import that seems to fail during export to H.264 and also has artifacts seen during preview. The medium level outputs at 15fps. Doesn't help to change resolution.
+
+# VLC
 
 What did help was using VLC to re-encode as [[VP8|http://en.wikipedia.org/wiki/VP8]], which now allows clean video editing and previews. It was a costly jump at first, but worth it. 
 
@@ -29,5 +31,13 @@ Tried 10Mbps and 350kbps for audio/video and had similar results.
 The glitches in video seem to come from the original source in some instances. The audio sync issue is introduced during transcoding. Looking into constant bit rate vs. variable. May need to extract the audio separately and patch the wav back in after the fact.
 
 Tried the vlc "threads=" option but I think that is probably requiring a special build. It seemed to divide the job, but only run one thread.
+
+# HandBrake
+
+[[HandBrake|https://handbrake.fr/]] is a nifty free tool that is allowing me to get more fine grained control on transcoding. I believe I can get to most of these options via vlc, but for now, the main thing is being able to set a constant framerate. Perhaps forcing "fps=30" is the way to go on VLC. 
+
+I'm using H.264 at "Fast" level, constant 30fps, etc.
+
+# Blu Ray
 
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
