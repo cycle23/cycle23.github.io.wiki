@@ -1,7 +1,5 @@
 A side project involves use of Sims4 and Adobe Premiere.
 
-I installed the [[VLC codec extension package|http://www.vlccodec.com/]] as well as a [[VP6/VP62|http://en.wikipedia.org/wiki/VP6]] [[codec package|http://marc.simon999.free.fr/vp6_vfw_codec.exe]].
-
 More info here if I want to then inject videos back into the game:
 [[Replace TV Programs in Sims4|http://www.modthesims.info/showthread.php?t=533897]]
 
@@ -10,6 +8,10 @@ More [[info here for Sims 4 cheats|http://www.reddit.com/r/sims4Cheats/wiki/inde
 Saving the videos Uncompressed seems to fail badly at high quality. The next level down is a good 30fps and 1024x576. However, trying to import that seems to fail during export to H.264 and also has artifacts seen during preview. The medium level outputs at 15fps. Doesn't help to change resolution.
 
 # VLC
+
+I installed the [[VLC codec extension package|http://www.vlccodec.com/]] as well as a [[VP6/VP62|http://en.wikipedia.org/wiki/VP6]] [[codec package|http://marc.simon999.free.fr/vp6_vfw_codec.exe]].
+
+Didn't seem to help Premiere altogether as the feed there is glitchy. Maybe it uses some other decoder for VP6.
 
 What did help was using VLC to re-encode as [[VP8|http://en.wikipedia.org/wiki/VP8]], which now allows clean video editing and previews. It was a costly jump at first, but worth it. 
 
