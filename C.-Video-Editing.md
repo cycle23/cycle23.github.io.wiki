@@ -17,3 +17,5 @@ From bat file:
         --extraintf=http:logger --verbose=2 --file-logging --logfile=convert.txt -I dummy "%%a" \
        --sout=#transcode{vcodec=VP80,acodec=mp3}:standard{access=file,mux=avi,dst="%%~na"_vp8.avi} \
        vlc://quit
+
+I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
