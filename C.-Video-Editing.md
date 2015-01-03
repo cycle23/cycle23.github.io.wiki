@@ -38,7 +38,11 @@ Tried the vlc "threads=" option but I think that is probably requiring a special
 
 [[HandBrake|https://handbrake.fr/]] is a nifty free tool that is allowing me to get more fine grained control on transcoding. I believe I can get to most of these options via vlc, but for now, the main thing is being able to set a constant framerate. Perhaps forcing "fps=30" is the way to go on VLC. 
 
-I'm using H.264 at "Fast" level, constant 30fps, etc.
+I'm using H.264 at "Fast" level, constant 30fps, etc. 
+
+Using "Very Fast" had no noticeable quality drop and was 3x faster during encoding. 
+
+File sizes are 3x bigger than before, but that should not be an issue.
 
 # Blu Ray
 
