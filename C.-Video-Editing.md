@@ -36,7 +36,7 @@ Tried the vlc "threads=" option but I think that is probably requiring a special
 
 # HandBrake
 
-[[HandBrake|https://handbrake.fr/]] is a nifty free tool that is allowing me to get more fine grained control on transcoding. I believe I can get to most of these options via vlc, but for now, the main thing is being able to set a constant framerate. Perhaps forcing "fps=30" is the way to go on VLC. 
+[[HandBrake|https://handbrake.fr/]] is a nifty free tool that is allowing me to get more fine grained control on transcoding. I believe I can get to most of these options via vlc, but for now, the main thing is being able to set a constant framerate. Perhaps forcing "fps=30" is the way to go on VLC.  (note: that did not help)
 
 I'm using H.264 at "Fast" level, constant 30fps, etc. 
 
