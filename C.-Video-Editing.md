@@ -61,6 +61,10 @@ And also saving at 1920x1080.
     Medium = 640, 0
     Large = 1920, 1080
 
+Using TAB camera mode and other settings allow even more fine grained camera control as well as field of view.
+
+[[Video Hints for Sims4 Camera|https://www.youtube.com/watch?v=KNVB0_OWKCw]]
+
 # Blu Ray
 
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
