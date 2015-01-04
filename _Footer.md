@@ -15,5 +15,5 @@
 * [[Learn RX|B.-Completed-LearnRX]]
     * [[Node JS and RX|B.1.-Using-Node.js]]
     * [[Continuing...|B.2.-Continuing-Getting-Started]]
+    * [[Promises|B.3.-Promises]]
 * [[Video Editing|C.-Video-Editing]]
-* [[Promises|D.-Promises]]
