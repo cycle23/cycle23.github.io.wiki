@@ -29,3 +29,13 @@ This ends up looking very similar to the logic I use at work with the Play archi
     }, function(error) {
       // handle errors
     });
+
+And allows the sort of async error chained behaviors used there as well:
+
+    getJSON("/post/1.json").then(function(post) {
+      return getJSON(post.commentURL);
+    }).then(function(comments) {
+      // proceed with access to posts and comments
+    }).catch(function(error) {
+      // handle errors in either of the two requests
+    });
