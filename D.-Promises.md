@@ -39,3 +39,5 @@ And allows the sort of async error chained behaviors used there as well:
     }).catch(function(error) {
       // handle errors in either of the two requests
     });
+
+Observables can be derived from Promises or converted into Promises, essentially mapping their resolve/reject to the basic onNext and onError functions of one another. 
