@@ -50,7 +50,16 @@ It turns out I can change to 10000 bitrate on the initial dump, although I tried
 
 [[Sims 4 Tips|http://kotaku.com/small-ways-to-make-your-sims-4-experience-way-better-1630713426]]
 
+And also saving at 1920x1080.
 
+    [VideoRecording]
+    LowQuality = video:vp6, audio:adpcm, fps:10.0, bitrate:1000
+    MediumQuality = video:vp6, audio:adpcm, fps:30.0, bitrate:4000
+    HighQuality = video:vp6, audio:adpcm, fps:30.0, bitrate:10000
+    MaxQuality = video:rgb24, audio:adpcm, fps:30.0, bitrate:10000
+    Small = 320, 0
+    Medium = 640, 0
+    Large = 1920, 1080
 
 # Blu Ray
 
