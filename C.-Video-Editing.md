@@ -44,6 +44,14 @@ Using "Very Fast" had no noticeable quality drop and was 3x faster during encodi
 
 File sizes are 3x bigger than before, but that should not be an issue.
 
+# Sims 4 Video Recording Options
+
+It turns out I can change to 10000 bitrate on the initial dump, although I tried to just use "vp8", but it did not change the artifact issue in Premiere, so sticking to the vp6 and HandBrake conversion.
+
+[[Sims 4 Tips|http://kotaku.com/small-ways-to-make-your-sims-4-experience-way-better-1630713426]]
+
+
+
 # Blu Ray
 
 I also had a little fun today with blu ray. In the end, the way to get that solved was to install mkvtoolnix and UI to rip the content that I owned because there was otherwise no way to play it on the system direct from blu ray.
