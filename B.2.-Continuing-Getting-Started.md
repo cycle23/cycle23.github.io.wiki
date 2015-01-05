@@ -16,4 +16,4 @@ In general, wasn't able to run or get too much from this sample. Need more backg
 
 Got a bit further to:
 
-[[Promises|D.-Promises]]
+[[Promises|B.3.-Promises]]
