@@ -12,7 +12,7 @@
     * [[WebAudioX|A.1.-WebAudioX]]
     * [[iOS Issues|A.2.-iOS-Audio-Combined-with-RXJs-Issues]]
     * [[Debugging jquery.mb.audio|A.3.-Debugging-jquery.mb.audio]]
-* [[Learn RX|B.-Completed-LearnRX]]
+* [[ReactiveJS Part 2: Learn RX|B.-ReactiveJS-Part-2:-Completed-LearnRX]]
     * [[Node JS and RX|B.1.-Using-Node.js]]
     * [[Continuing...|B.2.-Continuing-Getting-Started]]
     * [[Promises|B.3.-Promises]]
