@@ -17,3 +17,4 @@
     * [[Continuing...|B.2.-Continuing-Getting-Started]]
     * [[Promises|B.3.-Promises]]
 * [[Video Editing|C.-Video-Editing]]
+* [[Ramda Functional Javascript|D.-Ramda]]
