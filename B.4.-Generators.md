@@ -1,6 +1,7 @@
 The generators section with function* was interesting. Makes sense to me right up until the end. I can't make sense out of this at all:
 
-> That's just the beginning, as there are several operators such as concatMap/selectConcat and flatMap/selectMany > which take iterables as an argument so that we can further enable composition. For example, we could project > > > using generators from a flatMap operation.
+> That's just the beginning, as there are several operators such as concatMap/selectConcat and flatMap/selectMany > which take iterables as an argument so that we can further enable composition. For example, we could project 
+> using generators from a flatMap operation.
 
 ```
 var source = Rx.Observable.of(1,2,3)
