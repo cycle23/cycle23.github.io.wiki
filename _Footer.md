@@ -17,6 +17,7 @@
     * [[Continuing...|B.2.-Continuing-Getting-Started]]
     * [[Promises|B.3.-Promises]]
     * [[Generators|B.4.-Generators]]
-    * [[Transducers|B.5.-Transducers]]
+    * [[Transducers|B.5.-Transducers]] 
+    * [[Backpressure and Reactive Streams|B.6.-Backpressure-and-Reactive-Streams]]
 * [[Video Editing|C.-Video-Editing]]
 * [[Ramda Functional Javascript|D.-Ramda]]
