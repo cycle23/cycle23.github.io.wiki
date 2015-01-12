@@ -16,5 +16,6 @@
     * [[Node JS and RX|B.1.-Using-Node.js]]
     * [[Continuing...|B.2.-Continuing-Getting-Started]]
     * [[Promises|B.3.-Promises]]
+    * [[Generators|B.4.-Generators]]
 * [[Video Editing|C.-Video-Editing]]
 * [[Ramda Functional Javascript|D.-Ramda]]
