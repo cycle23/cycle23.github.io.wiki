@@ -19,6 +19,6 @@
     * [[Generators|B.4.-Generators]]
     * [[Transducers|B.5.-Transducers]] 
     * [[Backpressure and Reactive Streams|B.6.-Backpressure-and-Reactive-Streams]]
-    * [[Creation and Instance Operators|B.7.-Which-Operator-do-I-Use%3F]]
+    * [[Creation and Instance Operators|B.7.-Which-Operator-do-I-Use?]]
 * [[Video Editing|C.-Video-Editing]]
 * [[Ramda Functional Javascript|D.-Ramda]]
