@@ -1,0 +1,2 @@
+I liked these two sections for [[Creation|https://github.com/Reactive-Extensions/RxJS/blob/master/doc/gettingstarted/which-static.md]] and [[Instance|https://github.com/Reactive-Extensions/RxJS/blob/master/doc/gettingstarted/which-instance.md]] operators for Observables and Observable sequences, as they are expressive for the API usage as well as relate to use cases that could be mapped to stories in an agile planning methodology.
+
