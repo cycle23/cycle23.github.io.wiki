@@ -1,0 +1,1 @@
+[[Backpressure|https://github.com/Reactive-Extensions/RxJS/blob/master/doc/gettingstarted/backpressure.md]] gives lossy and loss-less methods for pausing and resuming Observable sequences. The idea of a Controlled Observable links back to [[Reactive Streams|http://www.reactive-streams.org/]], and is an ongoing area of development in RxJS.
