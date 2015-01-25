@@ -22,6 +22,6 @@
     * [[Creation and Instance Operators|B.7.-Which-Operator-do-I-Use?]]
     * [[Subjects|B.8.-Subjects,-Proxies-with-Replay]]
     * [[Schedulers|B.9.-Schedulers---Time-and-Execution-Contexts]]
-    * [[Testing with QUnit|B.10.-Testing]]
 * [[Video Editing|C.-Video-Editing]]
 * [[Ramda Functional Javascript|D.-Ramda]]
+* [[Javascript Testing|E.-Javascript Testing]]
