@@ -9,3 +9,5 @@ Took me a little while to realize there is no connection between the onNext/* se
 The second one uses the original input item and a series of subscribe/unsubscribe simulations at ticks and just makes sure our input shows those subscriptions.
 
 We are only testing length here, not actual content.
+
+I could not get the longStackTrace example to work. That may be specific to node?
