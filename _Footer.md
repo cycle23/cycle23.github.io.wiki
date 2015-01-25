@@ -26,4 +26,4 @@
 * [[Ramda Functional Javascript|D.-Ramda]]
 * [[Javascript Testing|E.-Javascript Testing]]
     * [[Testing with QUnit|E.1.-Testing-with-QUnit]]
-* [[RXJs Guidelines|F.-RXJs-Design-Principles]]
+* [[ReactiveJs Part 3: Design Guidelines|F.-RXJs-Design-Principles]]
