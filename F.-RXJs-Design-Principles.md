@@ -61,7 +61,7 @@ Rx.Observable.prototype.map = function (selector, thisArg) {
 
 > **Note**: do not protect calls to subscribe, dispose, onNext, onError and onCompleted methods. These calls are on the _edge of the monad_. Calling the onError method from these places will lead to unexpected behavior.
 
-Sequel idea -- **Gleaming the Cube 2: Edge of the Monad**
+Sequel idea -- **[[Gleaming the Cube|http://en.wikipedia.org/wiki/Gleaming_the_Cube]] 2: Edge of the Monad**
 
 
 
