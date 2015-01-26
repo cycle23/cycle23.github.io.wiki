@@ -63,6 +63,22 @@ Rx.Observable.prototype.map = function (selector, thisArg) {
 
 Sequel idea -- **[[Gleaming the Cube|http://en.wikipedia.org/wiki/Gleaming_the_Cube]] 2: Edge of the Monad**
 
+# [[Avoid introducing Concurrency|https://github.com/Reactive-Extensions/RxJS/tree/master/doc/designguidelines#59-avoid-introducing-concurrency]]
+
+> This includes not using such mechanisms as setTimeout, setImmediate, requestAnimationFrame, process.nextTick, etc which should be avoided directly in your code, and instead be wrapped by a Scheduler class.
+
+# [[Recursion Scheduler or Infinite Loop Generator|https://github.com/Reactive-Extensions/RxJS/tree/master/doc/designguidelines#512-avoid-deep-stacks-caused-by-recursion-in-operators]]
+
+scheduleRecursive can be used or:
+
+```
+Rx.Observable.repeat = function (value) {
+  return Rx.Observable.from(
+    function* () {
+      while(true) { yield value; }
+    }());
+};
+```
 
 
 
