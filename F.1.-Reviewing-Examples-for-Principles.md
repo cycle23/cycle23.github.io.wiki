@@ -1,0 +1,3 @@
+After seeing some of the principles here and reviewing the code, it's clear to see how the side effects of audio and alerts and such are unpredictable in many cases, and why behaviors are duplicated.
+
+It's not completely clear to me when and why the scan/zipArray method for the streams would be appropriate, but looking at a couple of the game examples, at least the [[Worzone|]] in particular, shows more heavy usage of some of the [[principles|F.-RxJS-Design-Principles]] described earlier.
