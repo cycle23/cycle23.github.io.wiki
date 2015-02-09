@@ -29,4 +29,5 @@
     * [[Testing with QUnit|E.1.-Testing-with-QUnit]]
 * [[ReactiveJs Part 3: Design Guidelines|F.-RXJs-Design-Principles]]
     * [[Reviewing Examples|F.1.-Reviewing-Examples-for-Principles]]
+    * [[Event Emitters and hasOwnProperty|F.2.-Event-Emitters-and-hasOwnProperty]]
 * [[Appendix, references|Z.-Appendix]]
