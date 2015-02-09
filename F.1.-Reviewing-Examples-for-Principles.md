@@ -10,3 +10,4 @@ Here's the list of next stuff:
 * [[Alphabet Invasion|https://github.com/Reactive-Extensions/RxJS/blob/master/examples/alphabetinvasion/alphabetinvasion.js]]
 * [[Worzone|https://github.com/Reactive-Extensions/RxJS/tree/master/examples/worzone]]
 
+The Event Emitters example makes use of [[hasOwnProperty|https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/hasOwnProperty]] and does so using an anonymous function definition to be as general as possible (see later in that definition).
