@@ -1,0 +1,10 @@
+Trying to review details for some of the items in the [[css|https://github.com/Reactive-Extensions/RxJS/tree/master/examples/alphabetinvasion/main.css]] for [[Alphabet Invasion|https://github.com/Reactive-Extensions/RxJS/tree/master/examples/alphabetinvasion]].
+
+```
+html {
+  margin: 0,
+  padding: 0
+}
+```
+
+This is a simple for of CSS Resetting. I ran across [[Eric's Archived Thoughts - Reset Reloaded|http://meyerweb.com/eric/thoughts/2007/05/01/reset-reloaded/]] for some details on that and then some.
