@@ -7,4 +7,4 @@ html {
 }
 ```
 
-This is a simple for of CSS Resetting. I ran across [[Eric's Archived Thoughts - Reset Reloaded|http://meyerweb.com/eric/thoughts/2007/05/01/reset-reloaded/]] for some details on that and then some. Also, there is the [[HTML CSS Reset|http://html5doctor.com/html-5-reset-stylesheet/]] page.
+This is a simple for of CSS Resetting. I ran across [[Eric's Archived Thoughts - Reset Reloaded|http://meyerweb.com/eric/thoughts/2007/05/01/reset-reloaded/]] for some details on that and then some. Also, there is the [[HTML CSS Reset|http://html5doctor.com/html-5-reset-stylesheet/]] page, and a general overview of CSS: [[CSS Coding|http://www.smashingmagazine.com/2009/10/05/mastering-css-coding-getting-started/#CSS-Basics1]].
