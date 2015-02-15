@@ -32,4 +32,5 @@
     * [[Event Emitters and hasOwnProperty|F.2.-Event-Emitters-and-hasOwnProperty]]
     * [[Canvas Paint Multiplier|F.3.-Canvas-Paint-Multiplier]]
     * [[Alphabet Invasion|F.4.-Alphabet-Invasion]]
+    * [[Worzone|F.5.-Worzone]]
 * [[Appendix, references|Z.-Appendix]]
