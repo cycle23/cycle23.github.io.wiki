@@ -33,5 +33,5 @@
     * [[Canvas Paint Multiplier|F.3.-Canvas-Paint-Multiplier]]
     * [[Alphabet Invasion|F.4.-Alphabet-Invasion]]
         * [[CSS Review|F.4.1.-CSS-Review]]
-        * [[HTML IE Meta Notes|F.4.2-HTML-IE-Meta-Notes]]
+        * [[HTML IE Meta Notes|F.4.2.-HTML-IE-Meta-Notes]]
 * [[Appendix, references|Z.-Appendix]]
