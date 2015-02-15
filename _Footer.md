@@ -34,4 +34,5 @@
     * [[Alphabet Invasion|F.4.-Alphabet-Invasion]]
         * [[CSS Review|F.4.1.-CSS-Review]]
         * [[HTML IE Meta Notes|F.4.2.-HTML-IE-Meta-Notes]]
+        * [[Javascript Notes|F.4.3.-Javascript-Notes]]
 * [[Appendix, references|Z.-Appendix]]
