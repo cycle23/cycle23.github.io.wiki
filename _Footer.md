@@ -27,7 +27,7 @@
 * [[Ramda Functional Javascript|D.-Ramda]]
 * [[Javascript Testing|E.-Javascript Testing]]
     * [[Testing with QUnit|E.1.-Testing-with-QUnit]]
-* [[ReactiveJs Part 3: Design Guidelines|F.-RXJs-Design-Principles]]
+* [[ReactiveJs Part 3: Design Guidelines and Examples|F.-RXJs-Design-Principles]]
     * [[Reviewing Examples|F.1.-Reviewing-Examples-for-Principles]]
     * [[Event Emitters and hasOwnProperty|F.2.-Event-Emitters-and-hasOwnProperty]]
     * [[Canvas Paint Multiplier|F.3.-Canvas-Paint-Multiplier]]
