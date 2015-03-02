@@ -7,3 +7,5 @@ With wifi, it seems to work fine.
 On iPad, appears to work so far but need to make sure it is loaded fully first.
 
 Shortening audio greatly and output as 8-bit 11k made difference, but still can tell choppiness.
+
+Could this possibly be side effect of using https://?
