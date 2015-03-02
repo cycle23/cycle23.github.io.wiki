@@ -35,4 +35,5 @@
     * [[Alphabet Invasion|F.4.-Alphabet-Invasion]]
     * [[Worzone|F.5.-Worzone]]
 * [[ReactiveJs Part 4: Refactor Donkey|G.-RXJs-Donkey-Refactor]]
+    * [[Howler and Publish|G.1.-Howler-Audio-Improvement]]
 * [[Appendix, references|Z.-Appendix]]
