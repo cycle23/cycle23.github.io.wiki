@@ -18,3 +18,10 @@ Kick ass.
 
 [[Refactor Donkey|http://cycle23.github.io/refactor-donkey]]
 
+next thoughts - 
+  * everytime coin goes off screen, speed up hater
+  * everytime you get a coin, coin goes faster, and hater slows down to original
+  * the faster hater is going when you get coin, the more points you get
+
+
+
