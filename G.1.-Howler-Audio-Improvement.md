@@ -1,0 +1,3 @@
+Use of Howler is simpler and is almost working on Chrome Beta on Android. Firefox did not work and with Chrome on 4G it is choppy.
+
+May be due to RxJS interference or may just be due to size of audio / bandwidth.
