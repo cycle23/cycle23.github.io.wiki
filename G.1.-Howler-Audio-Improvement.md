@@ -11,3 +11,8 @@ Shortening audio greatly and output as 8-bit 11k made difference, but still can 
 Could this possibly be side effect of using https://?
 
 In fact, it was SSL related on 4G.. took that requirement out, and works fine now, including Firefox on Android!
+
+Took a bit longer and debugged the repeating issue by using the RxJS [[publish|https://github.com/Reactive-Extensions/RxJS/tree/master/doc/designguidelines#48-use-the-publish-operator-to-share-side-effects]] feature, and tested that two audio streams works on all platforms.
+
+Kick ass.
+
