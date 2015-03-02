@@ -10,4 +10,4 @@ Shortening audio greatly and output as 8-bit 11k made difference, but still can 
 
 Could this possibly be side effect of using https://?
 
-In fact, it was SSL related on 4G.. took that requirement out, and works fine now.
+In fact, it was SSL related on 4G.. took that requirement out, and works fine now, including Firefox on Android!
