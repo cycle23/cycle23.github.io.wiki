@@ -16,7 +16,7 @@ Took a bit longer and debugged the repeating issue by using the RxJS [[publish|h
 
 Kick ass.
 
-[[Refactor Donkey|http://cycle23.github.io/refactor-donkey]]
+[[Refactor Donkey|http://cycle23.github.io/refactor-donkey]] -- [[source code|https://github.com/cycle23/cycle23.github.io/tree/master/refactor-donkey]]
 
 next thoughts - 
   * everytime coin goes off screen, speed up hater
