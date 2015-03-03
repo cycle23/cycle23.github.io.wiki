@@ -1,0 +1,3 @@
+I tried to do a bit of refactor and discovered a few new things about the way this Javascript function / encapsulation pattern works. I am wrapping in an odd way that is causing a full re-init of a lot of values, which could have bad side effects still for audio.
+
+See the [[refactor-refactor|https://github.com/cycle23/cycle23.github.io/tree/refactor-refactor]] branch for where I was heading, and the ways I sort of hacked around the global issues. I could still see some state issues which also says I need to learn more about the way the javascript is actually executing. I believe it is confusing matters for me to be using the Reactive contexts.
