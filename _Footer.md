@@ -36,4 +36,5 @@
     * [[Worzone|F.5.-Worzone]]
 * [[ReactiveJs Part 4: Refactor Donkey|G.-RXJs-Donkey-Refactor]]
     * [[Howler and Publish|G.1.-Howler-Audio-Improvement]]
+    * [[Refactor Refactor|G.2.-Refactor-Refactor]]
 * [[Appendix, references|Z.-Appendix]]
