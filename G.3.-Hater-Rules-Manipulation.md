@@ -26,3 +26,7 @@ Took out the modularity refactoring and point factor displays to retest.
 * Chrome appears choppy on 4G
 
 So, refactoring stands. Either way, probably reload crash could be related to invalid state of variable disposal.
+
+## IE9 does not launch
+
+The audio callbacks never go through on IE9. I'm OK with that. Screw you, users of IE9. 
