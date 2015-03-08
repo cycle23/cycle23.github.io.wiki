@@ -21,3 +21,8 @@ Can't really see anything specifically related to why firefox is crashing.
 
 Took out the modularity refactoring and point factor displays to retest.
 
+* I was able to reproduce the firefox crash
+* Builtin only plays the background audio
+* Chrome appears choppy on 4G
+
+So, refactoring stands. Either way, probably reload crash could be related to invalid state of variable disposal.
