@@ -30,3 +30,9 @@ So, refactoring stands. Either way, probably reload crash could be related to in
 ## IE9 does not launch
 
 The audio callbacks never go through on IE9. I'm OK with that. Screw you, users of IE9. 
+
+## All but the cookie
+
+I worked in the concept of lives and levels a bit with a timer. Score reset if you hit the hater. Entire system resets after 3 levels. 
+
+No high score at this point.
