@@ -1,6 +1,7 @@
 * [[History, Lead Up|0.-History-leadup]]
 * [[Purescript is Magic|1.-First-steps,-purescript-is-magic]]
-* [[ReactiveJS | Z.1.-ReactiveJS]]
+* [[ReactiveJS | Z.1.-ReactiveJS-Sections]]
+    Note: See above page for breakdown of sections within these parts.
     * [[ReactiveJS Part 1: Reactive Donkey|2.-Initial-ReactiveJS-Port]]
     * [[ReactiveJS Part 2: Learn RX|B.-ReactiveJS-Part-2:-Completed-LearnRX]]
     * [[ReactiveJs Part 3: Design Guidelines and Examples|F.-RXJs-Design-Principles]]
