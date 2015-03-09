@@ -36,3 +36,11 @@ The audio callbacks never go through on IE9. I'm OK with that. Screw you, users 
 I worked in the concept of lives and levels a bit with a timer. Score reset if you hit the hater. Entire system resets after 3 levels. 
 
 No high score at this point.
+
+## Used jquery-cookie
+
+[[jquery-cookie|https://github.com/carhartl/jquery-cookie]] now in use for high score.
+
+## lost functional way..
+
+Note: refactoring has led astray from functional/immutable values, mostly in the utils area and other multiplier factors. Not sure best way to handle this just yet.
