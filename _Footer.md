@@ -12,10 +12,15 @@
     * [[iOS Issues|A.2.-iOS-Audio-Combined-with-RXJs-Issues]]
     * [[Debugging jquery.mb.audio|A.3.-Debugging-jquery.mb.audio]]
     * [[HowlerJS for WebAudio|A.4.-HowlerJS---WebAudio-with-HTML5-Audio-fallback]]
+
 * [[Video Editing and Game Modding|C.-Video-Editing]]
     * [[Sims 4 Python|C.1.-Sims4-Modding]]
+
 * [[Ramda Functional Javascript|D.-Ramda]]
+
 * [[Javascript Testing|E.-Javascript Testing]]
     * [[Testing with QUnit|E.1.-Testing-with-QUnit]]
+
 * [[AngularJs Part 1: Angular Donkey|H.-Angular-Donkey]]
+
 * [[Appendix, references|Z.-Appendix]]
