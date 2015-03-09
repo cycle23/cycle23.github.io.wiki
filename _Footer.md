@@ -38,4 +38,5 @@
     * [[Howler and Publish|G.1.-Howler-Audio-Improvement]]
     * [[Refactor Refactor|G.2.-Refactor-Refactor]]
     * [[Hater Manipulator|G.3.-Hater-Rules-Manipulation]]
+* [[AngularJs Part 1: Angular Donkey|H.-Angular-Donkey]]
 * [[Appendix, references|Z.-Appendix]]
