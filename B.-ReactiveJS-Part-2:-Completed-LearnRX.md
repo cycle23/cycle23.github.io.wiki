@@ -1,3 +1,13 @@
+* [[Node JS and RX|B.1.-Using-Node.js]]
+* [[Continuing...|B.2.-Continuing-Getting-Started]]
+* [[Promises|B.3.-Promises]]
+* [[Generators|B.4.-Generators]]
+* [[Transducers|B.5.-Transducers]] 
+* [[Backpressure and Reactive Streams|B.6.-Backpressure-and-Reactive-Streams]]
+* [[Creation and Instance Operators|B.7.-Which-Operator-do-I-Use?]]
+* [[Subjects|B.8.-Subjects,-Proxies-with-Replay]]
+* [[Schedulers|B.9.-Schedulers---Time-and-Execution-Contexts]]
+
 Completed the 40 exercises on [[Learn RX|https://github.com/jhusain/learnrx]].
 
 This took probably 5-10 hours or so of time over the past week. Main idea was the basic functions:
