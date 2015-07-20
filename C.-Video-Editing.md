@@ -1,3 +1,8 @@
+
+https://github.com/cycle23/cycle23.github.io/wiki/C.3.--Cities-Skylines-Object-not-Found-Asset-error
+
+# Sims4 and Adobe Premiere Editing
+
 A side project involves use of Sims4 and Adobe Premiere.
 
 More info here if I want to then inject videos back into the game:
