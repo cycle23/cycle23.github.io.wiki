@@ -13,7 +13,7 @@
     * [[Debugging jquery.mb.audio|A.3.-Debugging-jquery.mb.audio]]
     * [[HowlerJS for WebAudio|A.4.-HowlerJS---WebAudio-with-HTML5-Audio-fallback]]
 
-* [[Video Editing and Game Modding|C.-Video-Editing]]
+* [[Video Editing and Game Modding|C.-Video-Editing-and-Game-Modding]]
     * [[Sims 4 Python|C.1.-Sims4-Modding]]
 
 * [[Ramda Functional Javascript|D.-Ramda]]
