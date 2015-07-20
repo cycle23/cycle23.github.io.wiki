@@ -28,4 +28,4 @@ for f in `cat ids.txt`;
   done
 ```
 
-There is some possibility this may not be necessary.
+There is some possibility this may not be necessary if you switch to Beta mode in Steam or perhaps that indicates there is an update to help soon. That thread also has other links to help on this issue.
