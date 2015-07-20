@@ -18,11 +18,13 @@ Set-Cookie: __utmz=...; path=/
 Curl loop on failed object list from log in ...\Steam\SteamApps\common\Cities_Skylines\Cities_Data\output_log.txt:
 
 ```
-grep "Unknown prefab" output_log.txt  | sort | uniq  | sed 's/.*prefab: //g' | sed 's/\..*//g' | grep "[0-9]" > ids.txt
+grep "Unknown prefab" output_log.txt  | sort | uniq  \
+  | sed 's/.*prefab: //g' | sed 's/\..*//g' | grep "[0-9]" > ids.txt
 
 for f in `cat ids.txt`; 
   do 
-    curl -b headers --data "id=${f}&appid=255710&sessionid=yourIDhere" http://steamcommunity.com/sharedfiles/subscribe
+    curl -b headers --data "id=${f}&appid=255710&sessionid=yourIDhere"  \
+        http://steamcommunity.com/sharedfiles/subscribe
   done
 ```
 
