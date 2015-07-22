@@ -29,3 +29,5 @@ for f in `cat ids.txt`;
 ```
 
 There is some possibility this may not be necessary if you switch to Beta mode in Steam or perhaps that indicates there is an update to help soon. That thread also has other links to help on this issue.
+
+I also found out since this point that this worked for all my cities but one, where I also needed to have Traffic++ mod enabled, as the items it subscribes to were by name and not able to be found via simple search.
