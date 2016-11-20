@@ -1,5 +1,5 @@
-* auto-gen TOC:
-{:toc}
+:toc:
+:toc-placement: preamble
 
 # Android Development
 
