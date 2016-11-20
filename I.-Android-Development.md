@@ -36,9 +36,9 @@ However, ran into an issue, ie:
     [error] (android:rGenerator) Failed to execute aapt
     [error] Total time: 1 s, completed Nov 19, 2016 10:22:54 PM
 
-Tried to use the example {com.example.test test} domain instead of my own and this still had issues.
+Tried to use the example `com.example.test test` domain instead of my own and this still had issues.
 
-Tried to workaround this by setting the {xmlns:app} value as described in the [StackOverflow srcCompat workaround post](http://stackoverflow.com/questions/38161864/no-resource-identifier-found-for-attribute-srccompat-in-package-learnapp-andr), but that just led to another.
+Tried to workaround this by setting the `xmlns:app` value as described in the [StackOverflow srcCompat workaround post](http://stackoverflow.com/questions/38161864/no-resource-identifier-found-for-attribute-srccompat-in-package-learnapp-andr), but that just led to another.
 
 #### Android Studio Load of test app
 In order to get another perspective, tried using the Studio to import the project. 
@@ -55,11 +55,11 @@ This led to its own interesting errors:
 This seems related to 2.11 not being fully supported for sbt plugins, as sbt 0.13 uses Scala 2.10 for its own work. 
 
 #### explicit add of support appcompat lib
-I added this to the root level {build.sbt}:
+I added this to the root level `build.sbt`:
 
     libraryDependencies += "com.android.support" % "appcompat-v7" % "25.0.1"
 
-But this led to an {{unsupported class file version 52.0}} error.
+But this led to an `unsupported class file version 52.0` error.
 
 
 ## Android VR
