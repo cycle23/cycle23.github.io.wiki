@@ -1,14 +1,15 @@
 # Android Development
 
 ## Android Setup
-[Android Studio](https://developer.android.com/studio/index.html)
-Intelli-J based. Installed "scala" and "android-scala" plugins.
+- [Android Studio](https://developer.android.com/studio/index.html)
+- [Scala NDK (native dev kit)](http://developer.android.com/ndk/downloads/index.html)
+
+Android Studio is Intelli-J based. Installed "scala" and "android-scala" plugins.
 
 Installed some OS level stuff (not sure if needed):
 
     root@madamDrip:~/dev# apt install android
-    root@madamDrip:~/dev# apt install androidsdk*
-     
+    root@madamDrip:~/dev# apt install androidsdk*     
 
 ## Android Scala Setup
 First scanned through these but did not want to start with activator and not ready to optimize emulator, but may be useful later.
@@ -19,7 +20,6 @@ First scanned through these but did not want to start with activator and not rea
 ### Scala Android
 - [Scala-Android github](https://github.com/scala-android)
 - [Scala-Android Quickstart](http://scala-android.org/quickstart/)
-- [Scala NDK (native dev kit)](http://developer.android.com/ndk/downloads/index.html)
 
 This is a tutorial that starts from command line and assumes SDK installed directly. Android Studio is now the main method to get to the SDK.. I did download the NDK directly. Not sure if this is going to be an issue yet or not, but will proceed.
 
