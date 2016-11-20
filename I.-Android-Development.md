@@ -26,7 +26,9 @@ This is a tutorial that starts from command line and assumes SDK installed direc
 In fact, that seems to be fine as it downloads its own SDK uses it. However, ran into an issue, ie:
 
     [info] QueuedCruncher is using /home/cody/.android/sbt/sdk/build-tools/25.0.0/aapt
-    [warn] /home/cody/dev/hello-android-scala/target/android/intermediates/res/layout/main.xml:17: error: No resource identifier found for attribute 'srcCompat' in package 'actor.unobservable.test'
+    [warn] /home/cody/dev/hello-android-scala/target/android/intermediates/res/layout/main.xml:17:
+           error: No resource identifier found for attribute 'srcCompat' 
+           in package 'actor.unobservable.test'
     [error] Failed to execute aapt
     [error] (android:rGenerator) Failed to execute aapt
     [error] Total time: 1 s, completed Nov 19, 2016 10:22:54 PM
