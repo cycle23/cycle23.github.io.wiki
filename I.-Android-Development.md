@@ -23,7 +23,10 @@ First scanned through these but did not want to start with activator and not rea
 
 This is a tutorial that starts from command line and assumes SDK installed directly. Android Studio is now the main method to get to the SDK.. I did download the NDK directly. Not sure if this is going to be an issue yet or not, but will proceed.
 
-In fact, that seems to be fine as it downloads its own SDK uses it. However, ran into an issue, ie:
+In fact, that seems to be fine as it downloads its own SDK uses it. 
+
+#### srcCompat issue
+However, ran into an issue, ie:
 
     [info] QueuedCruncher is using /home/cody/.android/sbt/sdk/build-tools/25.0.0/aapt
     [warn] /home/cody/dev/hello-android-scala/target/android/intermediates/res/layout/main.xml:17:
