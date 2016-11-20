@@ -19,7 +19,7 @@ First scanned through these but did not want to start with activator and not rea
 ### Scala Android
 - [Scala-Android github](https://github.com/scala-android)
 - [Scala-Android Quickstart](http://scala-android.org/quickstart/)
-- [Scala NDK (native dev kit](http://developer.android.com/ndk/downloads/index.html)
+- [Scala NDK (native dev kit)](http://developer.android.com/ndk/downloads/index.html)
 
 This is a tutorial that starts from command line and assumes SDK installed directly. Android Studio is now the main method to get to the SDK.. I did download the NDK directly. Not sure if this is going to be an issue yet or not, but will proceed.
 
