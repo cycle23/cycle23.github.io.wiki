@@ -39,6 +39,13 @@ Tried to workaround this by setting the {xmlns:app} value as described in the [S
 
 In order to get another perspective, tried using the Studio to import the project. At this point I found out the package is only provided in repos with scala 2.10 compilation (2.10.4 to be exact). I'd rather upgrade to 2.11.8, so I am trying to also compile that way by adding the cross compile option to the build.sbt for sbt-android.
 
+This led to its own interesting errors:
+
+    [error] /home/cody/dev/sbt-android/src/AndroidAppSettings.scala:137: can't expand macros compiled by previous versions of Scala
+    [error]     val checkdir = streams.value.cacheDirectory / "proguardRuleCheck"
+    [error]                    ^
+
+This seems related to 2.11 not being fully supported for sbt plugins, as sbt 0.13 uses Scala 2.10 for its own work. 
 
 ## Android VR
 https://github.com/googlevr/gvr-android-sdk
