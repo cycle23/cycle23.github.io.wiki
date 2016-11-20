@@ -54,6 +54,11 @@ This led to its own interesting errors:
 
 This seems related to 2.11 not being fully supported for sbt plugins, as sbt 0.13 uses Scala 2.10 for its own work. 
 
+#### explicit add of support appcompat lib
+I added this to the root level {build.sbt}:
+
+    libraryDependencies += "com.android.support" % "appcompat-v7" % "25.0.1"
+
 ## Android VR
 https://github.com/googlevr/gvr-android-sdk
 https://developers.google.com/vr/android/ndk/get-started
