@@ -37,7 +37,11 @@ Tried to use the example {com.example.test test} domain instead of my own and th
 
 Tried to workaround this by setting the {xmlns:app} value as described in the [StackOverflow srcCompat workaround post](http://stackoverflow.com/questions/38161864/no-resource-identifier-found-for-attribute-srccompat-in-package-learnapp-andr), but that just led to another.
 
-In order to get another perspective, tried using the Studio to import the project. At this point I found out the package is only provided in repos with scala 2.10 compilation (2.10.4 to be exact). I'd rather upgrade to 2.11.8, so I am trying to also compile that way by adding the cross compile option to the build.sbt for sbt-android.
+#### Android Studio Load of test app
+In order to get another perspective, tried using the Studio to import the project. 
+
+#### scala 2.11
+At this point I found out the package is only provided in repos with scala 2.10 compilation (2.10.4 to be exact). I'd rather upgrade to 2.11.8, so I am trying to also compile that way by adding the cross compile option to the build.sbt for sbt-android.
 
 This led to its own interesting errors:
 
