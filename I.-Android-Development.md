@@ -59,6 +59,9 @@ I added this to the root level {build.sbt}:
 
     libraryDependencies += "com.android.support" % "appcompat-v7" % "25.0.1"
 
+But this led to an {{unsupported class file version 52.0}} error.
+
+
 ## Android VR
 https://github.com/googlevr/gvr-android-sdk
 https://developers.google.com/vr/android/ndk/get-started
