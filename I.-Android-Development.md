@@ -1,5 +1,5 @@
-:toc:
-:toc-placement: preamble
+{:toc:}
+{:toc-placement: preamble}
 
 # Android Development
 
