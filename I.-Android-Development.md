@@ -40,10 +40,9 @@ Tried to use the example `com.example.test test` domain instead of my own and th
 
 Tried to workaround this by setting the `xmlns:app` value as described in the [StackOverflow srcCompat workaround post](http://stackoverflow.com/questions/38161864/no-resource-identifier-found-for-attribute-srccompat-in-package-learnapp-andr), but that just led to another.
 
-#### Android Studio Load of test app
+#### scala 2.11
 In order to get another perspective, tried using the Studio to import the project. 
 
-#### scala 2.11
 At this point I found out the package is only provided in repos with scala 2.10 compilation (2.10.4 to be exact). I'd rather upgrade to 2.11.8, so I am trying to also compile that way by adding the cross compile option to the build.sbt for sbt-android.
 
 This led to its own interesting errors:
@@ -86,6 +85,26 @@ javacOptions ++= Seq("-source", "1.7", "-target", "1.7")
 scalacOptions ++=Seq("-feature", "-Xexperimental" ,"-language:implicitConversions", "-language:postfixOps", "-target:jvm-1.7")
 ```
 
+#### Android Studio load of hello-android-scala
+Started Android Studio, where I already installed the various plugins referenced at [Scala on Android IDE](http://scala-android.org/ide_integration/).
+
+Specified to use the Android SDK v25.
+
+On startup, did see some errors seemingly related to lookup of appcompat-v7, but appearing to mix that with "support-v4"..
+
+```
+           [warn]   file:/home/cody/Android/Sdk/extras/google/m2repository/com/android/support/appcompat-v7/25.0.1/appcompat-v7-25.0.1.jar
+           [warn] ==== android libraries: tried
+           [warn]   file:/home/cody/Android/Sdk/extras/android/m2repository/com/android/support/appcompat-v7/25.0.1/appcompat-v7-25.0.1.jar
+           [warn] 	[FAILED     ] com.android.support#support-v4;25.0.1!support-v4.jar:  (0ms)
+           [warn] ==== local: tried
+           [warn]   /home/cody/.ivy2/local/com.android.support/support-v4/25.0.1/jars/support-v4.jar
+```
+
+Also noticed that `TypedViewHolder` was not highlighting properly.
+
+
+Also corrected the `Manifest file`, `Resources directory` folders to match the `src/main` paths under the `Project Structure/Project Settings/Modules/Android/Structure` menu.
 
 
 ## Android VR
