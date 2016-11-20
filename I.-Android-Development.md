@@ -11,7 +11,7 @@ Installed some OS level stuff (not sure if needed):
      
 
 ## Android Scala Setup
-[Macroid - ScalaOnAndroid](http://macroid.github.io/ScalaOnAndroid.html)
-[47 Degrees - Scala on Android](http://www.47deg.com/blog/scala-on-android-preparing-the-environment)
-[Scala-Android github](https://github.com/scala-android)
-[Scala-Android Quickstart](http://scala-android.org/quickstart/)
+- [Macroid - ScalaOnAndroid](http://macroid.github.io/ScalaOnAndroid.html)
+- [47 Degrees - Scala on Android](http://www.47deg.com/blog/scala-on-android-preparing-the-environment)
+- [Scala-Android github](https://github.com/scala-android)
+- [Scala-Android Quickstart](http://scala-android.org/quickstart/)
