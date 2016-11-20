@@ -61,6 +61,19 @@ I added this to the root level `build.sbt`:
 
 But this led to an `unsupported class file version 52.0` error.
 
+Trying to go for JDK 1.7 first led to issues with plugins, so I removed `.ivy2` and `.sbt` and started over, and got right back to the same point.
+
+```
+[error] sbt.IncompatiblePluginsException: Binary incompatibility in plugins detected.
+[error] Note that conflicts were resolved for some dependencies:
+[error] 	org.scalamacros:quasiquotes_2.10
+[error] 	org.bouncycastle:bcpkix-jdk15on
+[error] 	org.bouncycastle:bcprov-jdk15on
+[error] 	com.google.guava:guava
+[error] 	com.android.tools.external.com-intellij:uast
+[error] 	com.android.tools:annotations
+```
+
 
 ## Android VR
 https://github.com/googlevr/gvr-android-sdk
