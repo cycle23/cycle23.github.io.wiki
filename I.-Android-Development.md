@@ -1,3 +1,6 @@
+* auto-gen TOC:
+{:toc}
+
 # Android Development
 
 ## Android Setup
