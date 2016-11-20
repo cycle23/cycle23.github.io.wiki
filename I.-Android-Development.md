@@ -15,3 +15,4 @@ Installed some OS level stuff (not sure if needed):
 - [47 Degrees - Scala on Android](http://www.47deg.com/blog/scala-on-android-preparing-the-environment)
 - [Scala-Android github](https://github.com/scala-android)
 - [Scala-Android Quickstart](http://scala-android.org/quickstart/)
+- [Scala Libs for Android Emulator](https://github.com/svenwiegand/scala-libs-for-android-emulator)
