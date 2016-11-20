@@ -74,6 +74,19 @@ Trying to go for JDK 1.7 first led to issues with plugins, so I removed `.ivy2` 
 [error] 	com.android.tools:annotations
 ```
 
+Had to target 1.7 for the final steps. This is what I added to `build.sbt` by the end, on top of the [quickstart instructions](http://scala-android.org/quickstart/):
+
+```
+scalaVersion := "2.11.8"
+
+libraryDependencies += "com.android.support" % "appcompat-v7" % "25.0.1"
+
+javacOptions ++= Seq("-source", "1.7", "-target", "1.7")
+
+scalacOptions ++=Seq("-feature", "-Xexperimental" ,"-language:implicitConversions", "-language:postfixOps", "-target:jvm-1.7")
+```
+
+
 
 ## Android VR
 https://github.com/googlevr/gvr-android-sdk
