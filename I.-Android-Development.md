@@ -117,3 +117,9 @@ Also able to update the `assets` portion.
 - https://github.com/googlevr/gvr-android-sdk
 - https://developers.google.com/vr/android/ndk/get-started
 
+Was able to use Android Studio with the Pixel connected via USB to install the ControllerPaint app from the NDK/get-started link above. 
+
+Reminder: don't forget you are plugged into USB when using the headset for this mode :P
+
+Next goal will be to try Scala for this aspect.
+
