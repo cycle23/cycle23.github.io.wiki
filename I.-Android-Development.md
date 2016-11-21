@@ -121,5 +121,7 @@ Was able to use Android Studio with the Pixel connected via USB to install the C
 
 Reminder: don't forget you are plugged into USB when using the headset for this mode :P
 
-Next goal will be to try Scala for this aspect.
+Also tried out the Java samples, including making sure a CARDBOARD item would work almost OK on DAYDREAM just by changing the appropriate value in the manifest XML file (although would need to adapt to use the proper controller).
+
+Next goal will be to try Scala for this aspect, which means trying to pull in the VR library and then adapting the current item to a 3D animation.
 
