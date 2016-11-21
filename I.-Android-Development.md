@@ -106,8 +106,14 @@ Also noticed that `TypedViewHolder` was not highlighting properly.
 
 Also corrected the `Manifest file`, `Resources directory` folders to match the `src/main` paths under the `Project Structure/Project Settings/Modules/Android/Structure` menu.
 
+I also tried just running from Intelli-J community edition. Same issues, really. In the end, I opt to run the Nexus 6P with Android API 25 support, and then launch the app from sbt command line. 
+
+I can properly pick up the `TypedViewHolder` in the IDE after I build from sbt command line.
+
+Also able to update the `assets` portion.
+
 
 ## Android VR
-https://github.com/googlevr/gvr-android-sdk
-https://developers.google.com/vr/android/ndk/get-started
+- https://github.com/googlevr/gvr-android-sdk
+- https://developers.google.com/vr/android/ndk/get-started
 
