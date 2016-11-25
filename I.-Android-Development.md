@@ -184,3 +184,7 @@ proguardOptions ++= Seq(
   "-keep class com.google.protobuf.nano.*"
 )
 ```
+
+Started down the path of porting the Google VR SDK ControllerClient sample, which has had interesting turns.. also led me to:
+
+[Scala - A better Java for Android](https://robots.thoughtbot.com/scala-a-better-java-for-android)
