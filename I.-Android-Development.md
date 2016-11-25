@@ -125,3 +125,62 @@ Also tried out the Java samples, including making sure a CARDBOARD item would wo
 
 Next goal will be to try Scala for this aspect, which means trying to pull in the VR library and then adapting the current item to a 3D animation.
 
+### Android VR with Scala in Intelli-J
+
+I had to move the set of com.google.vr AARs to a suitable libs folder and include manually in `build.sbt`:
+```
+localAars ++= Seq(
+  file("src/main/libs/base.aar"),
+  file("src/main/libs/audio.aar"),
+  file("src/main/libs/common.aar"),
+  file("src/main/libs/commonwidget.aar"),
+  file("src/main/libs/controller.aar"),
+  file("src/main/libs/panowidget.aar"),
+  file("src/main/libs/videowidget.aar")
+)
+```
+
+This led to having several dozen unresolved references, ie:
+```
+Warning: com.google.vrtoolkit.cardboard.proto.nano.Session$TrackerState: can't find referenced class com.google.protobuf.nano.CodedInputByteBufferNano
+```
+
+After a bit more changes was able to get a compile including at least one (unused) VR import:
+
+```
+resolvers += Resolver.jcenterRepo
+
+localAars ++= Seq(
+  file("src/main/libs/base.aar"),
+  file("src/main/libs/audio.aar"),
+  file("src/main/libs/common.aar"),
+  file("src/main/libs/commonwidget.aar"),
+  file("src/main/libs/controller.aar"),
+  file("src/main/libs/panowidget.aar"),
+  file("src/main/libs/videowidget.aar")
+)
+
+libraryDependencies ++= Seq(
+  "com.android.support" % "appcompat-v7" % "25.0.1",
+  "com.google.protobuf.nano" % "protobuf-javanano" % "3.1.0",
+  "com.google.android.exoplayer" % "exoplayer" % "r1.5.12"
+)
+
+javacOptions ++= Seq("-source", "1.7", "-target", "1.7")
+
+scalacOptions ++=Seq("-feature", "-Xexperimental" ,"-language:implicitConversions", "-language:postfixOps", "-target:jvm-1.7")
+
+proguardOptions ++= Seq(
+  "-keepnames class com.google.vr.ndk.** { *; }",
+  "-keepnames class com.google.vr.sdk.** { *; }",
+  "-keepnames class com.google.vr.vrcore.library.api.** { *; }",
+  "-keep class com.google.vr.** { native <methods>; }",
+  "-keep class com.google.vr.cardboard.annotations.UsedByNative",
+  "-keep @com.google.vr.cardboard.annotations.UsedByNative class *",
+  "-keepclassmembers class * {@com.google.vr.cardboard.annotations.UsedByNative *;}",
+  "-keep class com.google.vr.cardboard.UsedByNative",
+  "-keep @com.google.vr.cardboard.UsedByNative class *",
+  "-keepclassmembers class * {@com.google.vr.cardboard.UsedByNative *;}",
+  "-keep class com.google.protobuf.nano.*"
+)
+```
