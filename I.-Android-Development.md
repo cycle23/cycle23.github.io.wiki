@@ -194,6 +194,7 @@ There are also other projects and talks now worth reviewing:
 * [Scaloid](https://github.com/pocorall/scaloid)
 * [EmptyBrackets](http://emptybrackets.com/)
 
+### Scaloid
 Started down the path a bit with Scaloid. It may be more than I need in some regards and not enough in others, but it is a good starting point for how to template around the various "on_" calls from Android, etc.
 
 Need to revisit [my own Scaloid fork](https://github.com/cycle23/scaloid) build where templates are generated, ie: 
