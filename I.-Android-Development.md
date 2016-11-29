@@ -188,3 +188,8 @@ proguardOptions ++= Seq(
 Started down the path of porting the Google VR SDK ControllerClient sample, which has had interesting turns.. also led me to:
 
 [Scala - A better Java for Android](https://robots.thoughtbot.com/scala-a-better-java-for-android)
+
+There are also other projects and talks now worth reviewing:
+* [Android my Scala](http://www.slideshare.net/ktoso/android-my-scala-jfokus-2013)
+* [Scaloid](https://github.com/pocorall/scaloid)
+* [EmptyBrackets](http://emptybrackets.com/)
