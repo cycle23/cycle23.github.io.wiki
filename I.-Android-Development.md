@@ -201,4 +201,11 @@ Need to revisit [my own Scaloid fork](https://github.com/cycle23/scaloid) build 
 
 [Inside Scaloid](https://github.com/pocorall/scaloid/wiki/Inside-Scaloid)
 
-Tried that out and it just regenerated the same files and reintroduced the unwanted `getVisibileTitleHeight` call. At least with my first attempt at finding the right local `ANDROID_HOME` (ie: `~/.android/sbt/sdk`)
+Tried that out and it just regenerated the same files and reintroduced the unwanted `getVisibileTitleHeight` call. At least with my first attempt at finding the right local `ANDROID_HOME` (ie: `~/.android/sbt/sdk`). For now just moving on with my own hackaround branch of scaloid.
+
+### Scala-ize the Sample
+
+Still working to try and determine best way to scala-ize the sample with the VR toolkit. I'm still just an amateur at the methodology required in Scala, to be honest, but that's exactly what this project is about.
+
+
+
